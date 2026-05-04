@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neos Fleet Liveries</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      background: #ffffff;
+      padding: 10px;
+      color: #000000;
+    }
+
+    .outer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .fleet-table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .fleet-table .title-row td {
+      background-color: #1f3864;
+      color: #ffffff;
+      font-weight: bold;
+      text-align: center;
+      padding: 4px 6px;
+      font-size: 13px;
+    }
+
+    .fleet-table .header-row td {
+      background-color: #1f3864;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 3px 6px;
+      text-align: left;
+      border: 1px solid #aaaaaa;
+    }
+
+    .fleet-table tr.data-row td {
+      padding: 2px 6px;
+      border: 1px solid #cccccc;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .fleet-table tr.data-row td.reg {
+      color: #c00000;
+    }
+  </style>
+</head>
+<body>
+
+<div class="outer-grid">
+
+  <!-- LEFT COLUMN -->
+  <div>
+
+    <!-- Boeing 787-9 Dreamliner -->
+    <table class="fleet-table">
+      <tr class="title-row"><td colspan="3">Boeing 787-9 Dreamliner</td></tr>
+      <tr class="header-row"><td>Registration</td><td>Name</td><td>Livery</td></tr>
+      <tr class="data-row"><td class="reg">EI-NEO</td><td>Spirit of Italy</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-NEW</td><td>Erminio Ferri</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-NEU</td><td>European Dream</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-NUA</td><td>Las Americas</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-NYE</td><td>Valerio Catullo</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-XIN</td><td>Ciudad de la Habana</td><td>Neos Standard</td></tr>
+    </table>
+
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div>
+
+    <!-- Boeing 737-800 -->
+    <table class="fleet-table" style="margin-bottom:12px;">
+      <tr class="title-row"><td colspan="3">Boeing 737-800</td></tr>
+      <tr class="header-row"><td>Registration</td><td>Name</td><td>Livery</td></tr>
+      <tr class="data-row"><td class="reg">I-NEOU</td><td>Città di Verona</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">I-NEOZ</td><td>Monte Rosa</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-HIL</td><td>—</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-HIM</td><td>—</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-GRJ</td><td>—</td><td>Neos Standard</td></tr>
+    </table>
+
+    <!-- Boeing 737-8 MAX -->
+    <table class="fleet-table">
+      <tr class="title-row"><td colspan="3">Boeing 737-8 MAX</td></tr>
+      <tr class="header-row"><td>Registration</td><td>Name</td><td>Livery</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZA</td><td>Marco Polo</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZB</td><td>Cristoforo Colombo</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZC</td><td>Amerigo Vespucci</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZD</td><td>Francesco Morosini</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZE</td><td>—</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZF</td><td>—</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZG</td><td>—</td><td>Neos Standard</td></tr>
+      <tr class="data-row"><td class="reg">EI-RZH</td><td>—</td><td>Neos Standard</td></tr>
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>
